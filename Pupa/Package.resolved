@@ -1,5 +1,5 @@
 {
-  "originHash" : "ea836d28524ddd2d3a6ec9df4940c5a06c829bc8ca81af8303ef0f155af1dcdf",
+  "originHash" : "0e6734c150162ee1c3abcb70b7bab941fbe56961320f697ef99641a910145dda",
   "pins" : [
     {
       "identity" : "networkimage",
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/stasel/WebRTC.git",
       "state" : {
-        "revision" : "0c0ad84dac6c1941c16a414dfcfba94691866e4c",
-        "version" : "154.0.0"
+        "revision" : "3b7fca3bf68209386d7c9818235bd178281f90af",
+        "version" : "158.0.0"
       }
     }
   ],
